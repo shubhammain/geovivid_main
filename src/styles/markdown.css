@@ -1,0 +1,45 @@
+@layer base {
+  .prose {
+    @apply max-w-none text-foreground;
+  }
+  
+  .prose h1, .prose h2, .prose h3, .prose h4, .prose h5, .prose h6 {
+    @apply text-primary-foreground font-semibold;
+  }
+  
+  .prose a {
+    @apply text-primary hover:underline;
+  }
+
+  .prose strong {
+    @apply text-primary-foreground;
+  }
+
+  .prose ul > li::before {
+    @apply bg-primary;
+  }
+
+  .prose blockquote {
+    @apply border-l-primary text-muted-foreground;
+  }
+
+  .prose-invert h1, .prose-invert h2, .prose-invert h3, .prose-invert h4, .prose-invert h5, .prose-invert h6 {
+    @apply text-foreground;
+  }
+  
+  .prose-invert a {
+    @apply text-primary hover:text-primary/80;
+  }
+
+  .prose-invert strong {
+    @apply text-foreground;
+  }
+  
+  .prose-invert ul > li::before {
+      @apply bg-primary;
+  }
+
+  .prose-invert blockquote {
+    @apply border-l-primary text-muted-foreground;
+  }
+}

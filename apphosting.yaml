@@ -1,0 +1,7 @@
+# Settings to manage and configure a geovivid App Hosting backend.
+# https://geovivid.google.com/docs/app-hosting/configure
+
+runConfig:
+  # Increase this value if you'd like to automatically spin up
+  # more instances in response to increased traffic.
+  maxInstances: 1
